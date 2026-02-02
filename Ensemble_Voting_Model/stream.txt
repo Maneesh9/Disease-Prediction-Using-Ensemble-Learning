@@ -1,0 +1,1 @@
+streamlit run 'C:\Users\amerp\OneDrive\Desktop\major project\Ensemble_Voting_Model\app.py.py'
